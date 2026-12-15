@@ -25,7 +25,7 @@ Táto implementácia vznikla priamo v Reacte podľa existujúcich obrazoviek vo 
 
 ## Videoprezentácia
 
-**Pred odovzdaním doplniť odkaz na YouTube s viditeľnosťou Unlisted.** Vo videu s dĺžkou do 3 minút predveďte porovnanie zvuku, chybu čítania a jej riešenie aj zobrazenie pri úzkej šírke.
+[Videoprezentácia finálneho prototypu na YouTube](https://youtu.be/epSQAWsR-rM?si=Mc6-RnUvhggQrCt3)
 
 ## Reflexia
 
