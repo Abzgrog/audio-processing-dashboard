@@ -29,9 +29,9 @@ export default function Analysis({ original, processed, settings, playback, demo
         </div>
       </div>
       <div className="comparison">
-        <ChartCard title="Before Processing" number={1} audio={original} demo={demo.original}
+        <ChartCard title="Before Processing" number={1} tone="original" audio={original} demo={demo.original}
           assets={[demoWave, demoSpectrum]} {...common} />
-        <ChartCard title="After Processing" number={2} audio={processed} demo={demo.processed}
+        <ChartCard title="After Processing" number={2} tone="processed" audio={processed} demo={demo.processed}
           assets={[resultWave, resultSpectrum]} status={!processed && waiting} {...common} />
       </div>
       {children}
@@ -39,9 +39,9 @@ export default function Analysis({ original, processed, settings, playback, demo
   );
 }
 
-function ChartCard({ title, number, audio, demo, assets, status, ...props }) {
+function ChartCard({ title, number, tone, audio, demo, assets, status, ...props }) {
   return (
-    <section className="surface chart-card" aria-label={title}>
+    <section className={`surface chart-card ${tone}`} aria-label={title}>
       <h3><span className="number" aria-hidden="true">{number}</span>{title}</h3>
       {Object.keys(figures).map((kind, i) => (
         <Plot key={kind} kind={kind} name={title} audio={audio} demoAsset={demo && assets[i]}

@@ -40,7 +40,8 @@ export function Player({ original, processed, playback, busy }) {
       <div className="track-switch" role="group" aria-label="Audio version">
         <button type="button" disabled={disabled} aria-pressed={playback.track === 'original'}
           onClick={() => playback.track !== 'original' && playback.select('original')}>Original</button>
-        <button type="button" disabled={!processed || busy} aria-pressed={playback.track === 'processed'}
+        <button type="button" className="processed-track" disabled={!processed || busy}
+          aria-pressed={playback.track === 'processed'}
           onClick={() => playback.track !== 'processed' && playback.select('processed')}>Processed</button>
       </div>
     </div>

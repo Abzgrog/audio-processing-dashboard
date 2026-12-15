@@ -24,7 +24,7 @@ export function waveform(canvas, audio) {
   const { width, height } = canvas;
   const center = height / 2;
   context.clearRect(0, 0, width, height);
-  context.strokeStyle = '#306df4';
+  context.strokeStyle = getComputedStyle(canvas).color;
   context.beginPath();
   for (let x = 0; x < width; x++) {
     const start = Math.floor(x * samples.length / width);
